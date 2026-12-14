@@ -23,4 +23,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Sujud"
+include(":core")
 include(":app")
+include(":wear")
